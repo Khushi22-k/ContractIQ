@@ -1,0 +1,38 @@
+.reports-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.report-actions {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.report-section {
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+}
+
+.report-section h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.report-text {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.report-loading {
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  padding: 30px;
+}

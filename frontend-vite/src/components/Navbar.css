@@ -1,0 +1,74 @@
+.navbar {
+  background-color: #FBEFEF;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-left .logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+}
+
+.navbar-left .logo .accent {
+  color: #F5AFAF;
+}
+
+.navbar-center {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar-center a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.navbar-center a:hover {
+  background-color: #F5AFAF;
+  color: white;
+}
+
+.navbar-right .profile-btn {
+  background-color: #F5AFAF;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.navbar-right .profile-btn:hover {
+  background-color: #e89a9a;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px 15px;
+  }
+
+  .navbar-left .logo {
+    font-size: 24px;
+  }
+
+  .navbar-center {
+    display: none; /* Hide on mobile, can add hamburger later */
+  }
+
+  .navbar-right .profile-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}

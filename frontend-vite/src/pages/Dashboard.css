@@ -1,0 +1,72 @@
+.dashboard-page {
+  background-color: #FCF8F8;
+  min-height: 100vh;
+}
+
+.dashboard-main {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-main h1 {
+  color: #333;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.dashboard-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #F9DFDF;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.progress-bar {
+  background-color: #FCF8F8;
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-fill {
+  background-color: #F5AFAF;
+  height: 100%;
+}
+
+.card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card li {
+  padding: 5px 0;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .dashboard-main {
+    padding: 20px 10px;
+  }
+
+  .dashboard-content {
+    grid-template-columns: 1fr;
+  }
+}

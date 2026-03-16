@@ -1,0 +1,55 @@
+.dashboard-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.card {
+  background-color: #FBEFEF;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  flex: 1;
+  text-align: center;
+}
+
+.card h3 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.progress-bar {
+  background-color: #FCF8F8;
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-fill {
+  background-color: #F5AFAF;
+  height: 100%;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.card li {
+  padding: 5px 0;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .dashboard-cards {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+}

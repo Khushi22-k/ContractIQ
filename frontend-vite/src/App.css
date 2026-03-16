@@ -1,0 +1,13 @@
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+input, button {
+  margin: 10px;
+  padding: 10px;
+}
+
+div {
+  margin: 20px 0;
+}

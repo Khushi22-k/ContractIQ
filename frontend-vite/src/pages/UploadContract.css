@@ -1,0 +1,103 @@
+.upload-page {
+  background-color: #FCF8F8;
+  min-height: 100vh;
+}
+
+.upload-main {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.upload-main h1 {
+  color: #333;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.upload-container {
+  background-color: #F9DFDF;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.upload-area {
+  border: 2px dashed #F5AFAF;
+  border-radius: 10px;
+  padding: 40px;
+  background-color: #FCF8F8;
+  transition: background-color 0.3s;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.upload-area:hover {
+  background-color: #FBEFEF;
+}
+
+.upload-icon {
+  font-size: 48px;
+  color: #F5AFAF;
+  margin-bottom: 10px;
+}
+
+.upload-area p {
+  color: #666;
+  margin: 10px 0;
+}
+
+.upload-btn {
+  background-color: #F5AFAF;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.upload-btn:hover {
+  background-color: #e89a9a;
+}
+
+.file-info {
+  margin-top: 20px;
+}
+
+.file-info p {
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.analyze-btn {
+  background-color: #F5AFAF;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.analyze-btn:hover {
+  background-color: #e89a9a;
+}
+
+@media (max-width: 768px) {
+  .upload-container {
+    padding: 20px;
+  }
+
+  .upload-area {
+    padding: 20px;
+  }
+
+  .upload-icon {
+    font-size: 36px;
+  }
+}
